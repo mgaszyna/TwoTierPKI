@@ -74,7 +74,7 @@ The root CA never signs server certificates directly - only intermediate CAs.
 
 ## 3.3 Intermediate CA Implementation
 
-- Created OpenSSL directory structure
+- Created OpenSSL directory structure  
 ![](../screenshots/intermediatedirectorystructure.png)
 - Generated private key and CSR 
 ![](../screenshots/intermediatecert.png) 
